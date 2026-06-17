@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мир животных</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        h1 {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .flex-container {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            padding: 20px;
+            background-color: #f0f8ff;
+        }
+
+        .flex-item {
+            background-color: #ffebcd;
+            border: 2px solid #deb887;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 10px;
+            width: 200px;
+            text-align: center;
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            padding: 20px;
+            background-color: #e0ffff;
+        }
+
+        .grid-item {
+            background-color: #ffe4e1;
+            border: 2px solid #ff69b4;
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Мир животных</h1>
+
+    <section>
+        <div class="flex-container">
+            <div class="flex-item">
+                <h3>Кошка</h3>
+                <p>Кошки - это милые и независимые существа.</p>
+            </div>
+            <div class="flex-item">
+                <h3>Собака</h3>
+                <p>Собаки - верные друзья человека.</p>
+            </div>
+            <div class="flex-item">
+                <h3>Попугай</h3>
+                <p>Попугаи - яркие и умные птицы.</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="grid-container">
+            <div class="grid-item">
+                <h3>Хомяк</h3>
+                <p>Хомяки - маленькие и пушистые питомцы.</p>
+            </div>
+            <div class="grid-item">
+                <h3>Кролик</h3>
+                <p>Кролики - дружелюбные и игривые создания.</p>
+            </div>
+            <div class="grid-item">
+                <h3>Черепаха</h3>
+                <p>Черепахи - долгожители с уникальной оболочкой.</p>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
